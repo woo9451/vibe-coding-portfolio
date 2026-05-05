@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LIM SEUNG HOON — Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-lang-en">
+    <header class="site-header">
+      <div class="site-header__brand">
+        <a href="#home" class="logo" data-i18n="logo">LIM SEUNG HOON</a>
+      </div>
+
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#home" data-i18n="nav_home">HOME</a></li>
+          <li><a href="#about" data-i18n="nav_about">ABOUT</a></li>
+          <li><a href="#work" data-i18n="nav_work">WORK</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__tools">
+        <button type="button" class="lang-switch" id="lang-switch" aria-label="Switch to Korean">KOR</button>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__content">
+          <p class="hero__greet" data-i18n="hero_greet">Hello, I'm Seung Hoon.</p>
+          <h1 class="hero__title" data-i18n="hero_title">Full Stack Developer</h1>
+          <p class="hero__location" data-i18n="hero_location">Based in Seoul, South Korea.</p>
+          <div class="hero__cta">
+            <a
+              class="btn btn--resume"
+              href="documents/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="btn_resume"
+              >Résumé</a
+            >
+            <a
+              class="btn btn--resume"
+              href="documents/portfolio.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="btn_portfolio"
+              >Portfolio</a
+            >
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__ring" aria-hidden="true"></div>
+          <div class="hero__photo-wrap">
+            <img
+              class="hero__photo"
+              src="images/profile.png"
+              alt="Profile photo of LIM SEUNG HOON"
+              data-i18n-alt="img_profile_alt"
+              width="320"
+              height="320"
+            />
+            <div class="hero__decor hero__decor--stars" aria-hidden="true">
+              <span>✦</span><span>✦</span><span>✦</span>
+            </div>
+            <div class="hero__decor hero__decor--slashes" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--about" id="about">
+        <div class="section__inner">
+          <p class="lead" data-i18n-html="about_lead">
+            For over ten years I worked in hospitality and multi-store operations—customer service, peak-time flow, and
+            reporting. I improved workflows with spreadsheets and standards before turning that mindset toward building web
+            services. In 2025 I completed a six-month, government-funded full-stack program at <strong>SolDesk</strong> in
+            Seoul (Java, Spring Boot, Python, FastAPI, React, and more). I’m applying for junior full-stack roles and
+            growing where backend and frontend meet.
+          </p>
+
+          <ul class="timeline">
+            <li class="timeline__item">
+              <span class="timeline__date" data-i18n="timeline_1_date">2013 — 2025</span>
+              <p class="timeline__text" data-i18n-html="timeline_1_text">
+                Coffee and retail operations at brands including <strong>Coffee Bean</strong>, <strong>Caffè Bene</strong>,
+                <strong>Illuwa</strong>, <strong>Banaple F&amp;B</strong>, and <strong>Store in Story</strong>—from barista
+                and store lead to HQ-style coordination and multi-store management. That path built collaboration,
+                accountability, and the habit of fixing issues on the ground—now applied to development teamwork.
+              </p>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__date" data-i18n="timeline_2_date">2020 — 2024</span>
+              <p class="timeline__text" data-i18n-html="timeline_2_text">
+                <strong>Bachelor of Business Administration</strong>, Korea National Open University (four-year program,
+                graduated). Studied while working full-time—building analysis, documentation, and organizational skills I
+                still use when clarifying requirements and issues with teams.
+              </p>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__date" data-i18n="timeline_3_date">2025</span>
+              <p class="timeline__text" data-i18n-html="timeline_3_text">
+                <strong>SolDesk</strong> “Java · Python · ChatGPT AI Developer” track (~6 months, May–Nov 2025): HTML/CSS/JS,
+                Java &amp; Spring Boot, MySQL, Python &amp; FastAPI, React, and team projects. Capstone
+                <strong>ITDA</strong>—a developer study/project matching platform (React, FastAPI, MySQL)—where I focused on
+                JWT auth, social login (Google · Naver · Kakao), and account/session flows.
+                <strong>Information Processing Engineer</strong> written exam passed (Sep 2025); Computer Skills Level 2.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--work" id="work">
+        <div class="section__inner">
+          <p class="lead" data-i18n-html="work_lead">
+            Projects from the SolDesk bootcamp and my GitHub. Team work followed Git branching and code review; I dug into
+            auth and API integration until issues were resolved end to end.
+          </p>
+
+          <div class="work-grid">
+            <article class="work-card">
+              <a class="work-card__media" href="https://github.com/Seryu98/team-project" target="_blank" rel="noopener noreferrer">
+                <div class="work-card__image-wrap">
+                  <img
+                    src="images/work-itda.jpg"
+                    alt=""
+                    data-i18n-alt="work_itda_alt"
+                    width="400"
+                    height="250"
+                    loading="lazy"
+                  />
+                </div>
+              </a>
+              <time class="work-card__date" datetime="2025-09-01" data-i18n="work_itda_date">Sep — Oct 2025 · Team (4)</time>
+              <h2 class="work-card__title">
+                <a href="https://github.com/Seryu98/team-project" target="_blank" rel="noopener noreferrer">ITDA</a>
+              </h2>
+              <p class="work-card__excerpt" data-i18n-html="work_itda_excerpt">
+                Developer community for study and project matching. <strong>React (Vite)</strong>,
+                <strong>FastAPI</strong>, <strong>MySQL</strong>. I owned authentication—JWT, OAuth2 social login,
+                account/session handling, shared modals, and API error surfacing on the client.
+              </p>
+              <p class="work-card__more">
+                <a href="https://github.com/Seryu98/team-project" target="_blank" rel="noopener noreferrer" data-i18n="work_github_more">View on GitHub →</a>
+              </p>
+            </article>
+
+            <article class="work-card">
+              <a class="work-card__media" href="https://github.com/woo9451/my-first-site" target="_blank" rel="noopener noreferrer">
+                <div class="work-card__image-wrap">
+                  <img
+                    src="images/work-first.jpg"
+                    alt=""
+                    data-i18n-alt="work_first_alt"
+                    width="400"
+                    height="250"
+                    loading="lazy"
+                  />
+                </div>
+              </a>
+              <time class="work-card__date" datetime="2025-01-01" data-i18n="work_first_date">2025 · Personal</time>
+              <h2 class="work-card__title">
+                <a href="https://github.com/woo9451/my-first-site" target="_blank" rel="noopener noreferrer">my-first-site</a>
+              </h2>
+              <p class="work-card__excerpt" data-i18n-html="work_first_excerpt">
+                My first site repo after picking up web basics (<strong>TypeScript</strong>). Practice focused on layout,
+                deployment flow, and a Git-first workflow.
+              </p>
+              <p class="work-card__more">
+                <a href="https://github.com/woo9451/my-first-site" target="_blank" rel="noopener noreferrer" data-i18n="work_github_more">View on GitHub →</a>
+              </p>
+            </article>
+
+            <article class="work-card">
+              <a class="work-card__media" href="https://github.com/woo9451/carbon-pcf-app" target="_blank" rel="noopener noreferrer">
+                <div class="work-card__image-wrap">
+                  <img
+                    src="images/work-carbon.jpg"
+                    alt=""
+                    data-i18n-alt="work_carbon_alt"
+                    width="400"
+                    height="250"
+                    loading="lazy"
+                  />
+                </div>
+              </a>
+              <time class="work-card__date" datetime="2026-01-01" data-i18n="work_carbon_date">2026 · Personal (small scope)</time>
+              <h2 class="work-card__title">
+                <a href="https://github.com/woo9451/carbon-pcf-app" target="_blank" rel="noopener noreferrer">carbon-pcf-app</a>
+              </h2>
+              <p class="work-card__excerpt" data-i18n-html="work_carbon_excerpt">
+                A compact <strong>TypeScript</strong> exercise using PCF (Power Apps Component Framework). After passing
+                document screening at <strong>Hana Loop Co., Ltd.</strong>, I received a take-home assignment during the
+                interview process—completed as an individual, small-scope practice rather than a production rollout.
+              </p>
+              <p class="work-card__more">
+                <a href="https://github.com/woo9451/carbon-pcf-app" target="_blank" rel="noopener noreferrer" data-i18n="work_github_more">View on GitHub →</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="contact">
+        <div class="section__inner section__inner--contact">
+          <div class="contact__image-wrap">
+            <img
+              src="images/contact.jpg"
+              alt=""
+              data-i18n-alt="contact_img_alt"
+              width="600"
+              height="450"
+              loading="lazy"
+            />
+          </div>
+          <div class="contact__body">
+            <p class="lead" data-i18n-html="contact_lead">
+              For hiring or collaboration, reach me by email or GitHub. Résumé and portfolio PDFs are available from the
+              buttons at the top.
+            </p>
+            <ul class="contact__list">
+              <li>
+                <a href="mailto:woo121168@gmail.com">woo121168@gmail.com</a>
+              </li>
+              <li>
+                <a href="https://github.com/woo9451" target="_blank" rel="noopener noreferrer">github.com/woo9451</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <span data-i18n="footer_prefix">©</span> <span id="year"></span>
+        <span data-i18n="footer_suffix"> Seung Hoon Lim. All rights reserved.</span>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
